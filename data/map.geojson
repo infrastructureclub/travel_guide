@@ -17964,6 +17964,24 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
+                    8.566379,
+                    46.558799,
+                    0
+                ]
+            },
+            "properties": {
+                "name": "Sasso San Gottardo",
+                "styleUrl": "#icon-1636-F9A825-labelson",
+                "styleHash": "-73d4c685",
+                "icon": "images/icon-2.png",
+                "description": "Large WW2 military bunker"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
                     23.9055879,
                     38.1671515,
                     0

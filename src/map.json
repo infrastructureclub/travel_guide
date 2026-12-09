@@ -13,7 +13,7 @@
       "name": "Interesting Things"
     },
     "museums-attractions": {
-      "count": 592,
+      "count": 593,
       "name": "Museums / attractions"
     },
     "nature": {
@@ -11699,6 +11699,18 @@
       "googlePlaceId": "ChIJwWy1b4nzGGARvyTHzxAa1GM",
       "id": "sasazuka-greenway-public-toilets-the-tokyo-toilet-1",
       "name": "Sasazuka Greenway Public Toilets - The Tokyo Toilet #1"
+    },
+    "sasso-san-gottardo": {
+      "category": "museums-attractions",
+      "coordinates": [
+        8.566379,
+        46.558799
+      ],
+      "created": "2026-12-09T20:19:05.921967",
+      "description": "Large WW2 military bunker",
+      "googlePlaceId": "ChIJc80rEZR2hUcR0zildEiwqgU",
+      "id": "sasso-san-gottardo",
+      "name": "Sasso San Gottardo"
     },
     "satellite-control-of-network": {
       "category": "not-open-to-public-but-visible",

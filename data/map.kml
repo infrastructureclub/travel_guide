@@ -9853,6 +9853,16 @@
           </coordinates>
         </Point>
       </Placemark>
+      <Placemark>
+        <name>Sasso San Gottardo</name>
+        <description>Large WW2 military bunker</description>
+        <styleUrl>#icon-1636-F9A825-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            8.566379,46.558799,0
+          </coordinates>
+        </Point>
+      </Placemark>
     </Folder>
     <Folder>
       <name>Industry</name>

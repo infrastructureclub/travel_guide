@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 21 Nov 2026 18:55:20 +0000</lastBuildDate>
-    <item>
-      <title>“JAL Sky Museum” added in Haneda, Japan</title>
-      <link>https://infrastructureclub.org/travel_guide/#jal-sky-museum</link>
-      <description>Small museum with historical uniforms/memorabilia/gift shop followed by a tour of the JAL maintenance hangars where you get to see people at work maintaining JAL's fleet. Reservations need to be made a month in advance, and whilst the museum exhibits are bi-lingual it may be worth emailing after making a reservation to specify that you'd prefer an English-speaking guide if one's available (unless your Japanese is good enough to understand the safety instructions and plane facts!)</description>
-      <guid isPermaLink="false">jal-sky-museum</guid>
-      <pubDate>Thu, 02 Apr 2026 13:26:37 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 20:19:05 +0000</lastBuildDate>
     <item>
       <title>“Osaka Monorail Banpaku-Kinen-Koen Station” added in Ibaraki, Japan</title>
       <link>https://infrastructureclub.org/travel_guide/#osaka-monorail-banpaku-kinen-koen-station</link>
@@ -364,6 +357,13 @@ Has adjacent pseudo transporter bridge / hand-cranked cable car.</description>
       <link>https://infrastructureclub.org/travel_guide/#red-dot-design-museum</link>
       <guid isPermaLink="false">red-dot-design-museum</guid>
       <pubDate>Sat, 21 Nov 2026 18:55:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>“Sasso San Gottardo” added in Airolo, Switzerland</title>
+      <link>https://infrastructureclub.org/travel_guide/#sasso-san-gottardo</link>
+      <description>Large WW2 military bunker</description>
+      <guid isPermaLink="false">sasso-san-gottardo</guid>
+      <pubDate>Wed, 09 Dec 2026 20:19:05 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -4110,6 +4110,15 @@
           </coordinates>
         </Point>
       </Placemark>
+      <Placemark>
+        <name>TGVZU – Technikgeschichtlicher Verein Zürcher Unterland</name>
+        <styleUrl>#icon-1636-A52714-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            8.4638209,47.4021636,0
+          </coordinates>
+        </Point>
+      </Placemark>
     </Folder>
     <Folder>
       <name>Museums / attractions</name>

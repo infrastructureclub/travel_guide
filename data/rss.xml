@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:32:27 +0000</lastBuildDate>
-    <item>
-      <title>“Gate Tower Building” added in Umeda, Japan</title>
-      <link>https://infrastructureclub.org/travel_guide/#gate-tower-building</link>
-      <description>Building with a highway running through it</description>
-      <guid isPermaLink="false">gate-tower-building</guid>
-      <pubDate>Thu, 09 Apr 2026 19:16:47 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 21:51:57 +0000</lastBuildDate>
     <item>
       <title>“Stourbridge Junction - Unique train shuttle to Stourbridge Town” added in Stourbridge, United Kingdom</title>
       <link>https://infrastructureclub.org/travel_guide/#stourbridge-junction-unique-train-shuttle-to-stourbridge-town</link>
@@ -361,6 +354,12 @@ Has adjacent pseudo transporter bridge / hand-cranked cable car.</description>
       <link>https://infrastructureclub.org/travel_guide/#pooseum</link>
       <guid isPermaLink="false">pooseum</guid>
       <pubDate>Sat, 12 Dec 2026 05:32:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>“TGVZU – Technikgeschichtlicher Verein Zürcher Unterland” added in Oberengstringen / Zentrum, Switzerland</title>
+      <link>https://infrastructureclub.org/travel_guide/#tgvzu-technikgeschichtlicher-verein-zrcher-unterland</link>
+      <guid isPermaLink="false">tgvzu-technikgeschichtlicher-verein-zrcher-unterland</guid>
+      <pubDate>Sat, 12 Dec 2026 21:51:57 +0000</pubDate>
     </item>
   </channel>
 </rss>

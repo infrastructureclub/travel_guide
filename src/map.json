@@ -9,7 +9,7 @@
       "name": "Industry"
     },
     "interesting-things": {
-      "count": 371,
+      "count": 372,
       "name": "Interesting Things"
     },
     "museums-attractions": {
@@ -13585,6 +13585,17 @@
       "googlePlaceId": "ChIJh2Wp5D9XqEcRxAmI3xwUcUI",
       "id": "teufelsberg",
       "name": "Teufelsberg"
+    },
+    "tgvzu-technikgeschichtlicher-verein-zrcher-unterland": {
+      "category": "interesting-things",
+      "coordinates": [
+        8.4638209,
+        47.4021636
+      ],
+      "created": "2026-12-12T21:51:57.216242",
+      "googlePlaceId": "ChIJQZ8_YoULkEcRSYBfm95XOsU",
+      "id": "tgvzu-technikgeschichtlicher-verein-zrcher-unterland",
+      "name": "TGVZU – Technikgeschichtlicher Verein Zürcher Unterland"
     },
     "thackray-museum-of-medicine": {
       "category": "museums-attractions",

@@ -7,35 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:19:05 +0000</lastBuildDate>
-    <item>
-      <title>“Osaka Monorail Banpaku-Kinen-Koen Station” added in Ibaraki, Japan</title>
-      <link>https://infrastructureclub.org/travel_guide/#osaka-monorail-banpaku-kinen-koen-station</link>
-      <description>This station is served by both the Osaka Monorail main line as well as the Saito branch line - which means to the east there's a remarkable set of switchable monorail track which can be fun to watch as trains come in and out of the station as sections of the track rearrange themselves. Trains from the branch line normally terminate here, but run through to Senri-Chuo station during the peaks.</description>
-      <guid isPermaLink="false">osaka-monorail-banpaku-kinen-koen-station</guid>
-      <pubDate>Thu, 02 Apr 2026 19:04:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>“Natural History Museum Rotterdam” added in Rotterdam, Netherlands</title>
-      <link>https://infrastructureclub.org/travel_guide/#natural-history-museum-rotterdam</link>
-      <description>Contains a permanent collection of 'famous' dead animals, including a stone marten that once snuck into and shut down the Large Hadron Collider at CERN, and a swallow that was shot after knocking over 23,000 dominoes.</description>
-      <guid isPermaLink="false">natural-history-museum-rotterdam</guid>
-      <pubDate>Thu, 02 Apr 2026 19:04:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>“Omoide Yokocho Memory Lane” added in Kabukicho, Japan</title>
-      <link>https://infrastructureclub.org/travel_guide/#omoide-yokocho-memory-lane</link>
-      <description>Another street of tiny bars, also known as piss alley.</description>
-      <guid isPermaLink="false">omoide-yokocho-memory-lane</guid>
-      <pubDate>Thu, 09 Apr 2026 19:16:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>“Fuji Television Headquarters “HACHITAMA” Spherical Observation Room” added in Daiba, Japan</title>
-      <link>https://infrastructureclub.org/travel_guide/#fuji-television-headquarters-hachitama-spherical-observation-room</link>
-      <description>Building with a big "ball" in it, has a observation deck.</description>
-      <guid isPermaLink="false">fuji-television-headquarters-hachitama-spherical-observation-room</guid>
-      <pubDate>Thu, 09 Apr 2026 19:16:47 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 05:32:27 +0000</lastBuildDate>
     <item>
       <title>“Gate Tower Building” added in Umeda, Japan</title>
       <link>https://infrastructureclub.org/travel_guide/#gate-tower-building</link>
@@ -364,6 +336,31 @@ Has adjacent pseudo transporter bridge / hand-cranked cable car.</description>
       <description>Large WW2 military bunker</description>
       <guid isPermaLink="false">sasso-san-gottardo</guid>
       <pubDate>Wed, 09 Dec 2026 20:19:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>“Kruunuvuorensilta” added in Kulosaari, Finland</title>
+      <link>https://infrastructureclub.org/travel_guide/#kruunuvuorensilta</link>
+      <description>Longest bridge, only for pedestrians, bikes and trams.</description>
+      <guid isPermaLink="false">kruunuvuorensilta</guid>
+      <pubDate>Sat, 12 Dec 2026 05:32:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>“Gordon Dam” added in Queenstown, Australia</title>
+      <link>https://infrastructureclub.org/travel_guide/#gordon-dam</link>
+      <guid isPermaLink="false">gordon-dam</guid>
+      <pubDate>Sat, 12 Dec 2026 05:32:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>“Grote Reber Museum” added in Cambridge, Australia</title>
+      <link>https://infrastructureclub.org/travel_guide/#grote-reber-museum</link>
+      <guid isPermaLink="false">grote-reber-museum</guid>
+      <pubDate>Sat, 12 Dec 2026 05:32:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>“Pooseum” added in Richmond, Australia</title>
+      <link>https://infrastructureclub.org/travel_guide/#pooseum</link>
+      <guid isPermaLink="false">pooseum</guid>
+      <pubDate>Sat, 12 Dec 2026 05:32:27 +0000</pubDate>
     </item>
   </channel>
 </rss>

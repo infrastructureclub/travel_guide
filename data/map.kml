@@ -22,25 +22,6 @@
         <text><![CDATA[<h3>$[name]</h3>]]></text>
       </BalloonStyle>
     </Style>
-    <Style id="icon-1608-006064-labelson">
-      <IconStyle>
-        <scale>1</scale>
-        <Icon>
-          <href>images/icon-8.png</href>
-        </Icon>
-      </IconStyle>
-    </Style>
-    <Style id="icon-1608-006064-labelson-nodesc">
-      <IconStyle>
-        <scale>1</scale>
-        <Icon>
-          <href>images/icon-8.png</href>
-        </Icon>
-      </IconStyle>
-      <BalloonStyle>
-        <text><![CDATA[<h3>$[name]</h3>]]></text>
-      </BalloonStyle>
-    </Style>
     <Style id="icon-1608-F9A825-labelson">
       <IconStyle>
         <scale>1</scale>
@@ -54,6 +35,25 @@
         <scale>1</scale>
         <Icon>
           <href>images/icon-4.png</href>
+        </Icon>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1636-006064-labelson">
+      <IconStyle>
+        <scale>1</scale>
+        <Icon>
+          <href>images/icon-8.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1636-006064-labelson-nodesc">
+      <IconStyle>
+        <scale>1</scale>
+        <Icon>
+          <href>images/icon-8.png</href>
         </Icon>
       </IconStyle>
       <BalloonStyle>
@@ -4097,6 +4097,16 @@
         <Point>
           <coordinates>
             5.4380117,52.6112305,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kruunuvuorensilta</name>
+        <description>Longest bridge, only for pedestrians, bikes and trams.</description>
+        <styleUrl>#icon-1636-A52714-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            25.0022433,60.174257,0
           </coordinates>
         </Point>
       </Placemark>
@@ -13203,13 +13213,31 @@
           </coordinates>
         </Point>
       </Placemark>
+      <Placemark>
+        <name>Gordon Dam</name>
+        <styleUrl>#icon-1856-0F9D58-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            145.9764038,-42.7302418,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Grote Reber Museum</name>
+        <styleUrl>#icon-1856-0F9D58-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            147.4409276,-42.8038809,0
+          </coordinates>
+        </Point>
+      </Placemark>
     </Folder>
     <Folder>
       <name>Para-infrastructural / cultural</name>
       <Placemark>
         <name>Gravenstein Apple Fair</name>
         <description>They like apples.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.8475158,38.4040912,0
@@ -13220,7 +13248,7 @@
         <name>National Lentil Festial
 </name>
         <description>http://www.lentilfest.com/</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -117.1732556,46.7315357,0
@@ -13229,7 +13257,7 @@
       </Placemark>
       <Placemark>
         <name>Burke Museum of Natural History and Culture</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.3115365,47.6604329,0
@@ -13238,7 +13266,7 @@
       </Placemark>
       <Placemark>
         <name>Museum of Anthropology at UBC</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -123.2594409,49.2695015,0
@@ -13247,7 +13275,7 @@
       </Placemark>
       <Placemark>
         <name>Pacific Science Center</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.351493,47.6200328,0
@@ -13256,7 +13284,7 @@
       </Placemark>
       <Placemark>
         <name>Science World</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -123.103834,49.273376,0
@@ -13265,7 +13293,7 @@
       </Placemark>
       <Placemark>
         <name>OMSI</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.6660352,45.508393,0
@@ -13274,7 +13302,7 @@
       </Placemark>
       <Placemark>
         <name>California Academy of Sciences</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.4660947,37.7698646,0
@@ -13284,7 +13312,7 @@
       <Placemark>
         <name>Prelinger Library</name>
         <description>Highly influential library and film archive.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.4096368,37.7748604,0
@@ -13294,7 +13322,7 @@
       <Placemark>
         <name>Oakland Museum of California</name>
         <description>Broad in scope, from local nature to contemporary arts. Every time I take someone here we leave wishing we had more time.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.2633654,37.7987496,0
@@ -13304,7 +13332,7 @@
       <Placemark>
         <name>University of California Botanical Garden</name>
         <description>A relatively small institution, but dense with interesting plants.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.2387194,37.875145,0
@@ -13314,7 +13342,7 @@
       <Placemark>
         <name>Locke Chinese School Museum</name>
         <description>This preserved village documents the lives of Chinese immigrants who helped create a lot of early California’s settler infrastructure. Very interesting and very “weird” in the sense that if you didn’t already know about it, you’d never guess it from anything else you saw in the area. Not the most sophisticated of museums, yet highly recommended if you’re passing by.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -121.509951,38.2510194,0
@@ -13324,7 +13352,7 @@
       <Placemark>
         <name>Oregon Shakespeare Festival</name>
         <description>A somewhat quixotic Shakespeare festival in a middle-of-nowhere town that slowly became one of the world’s largest.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.7150472,42.1961139,0
@@ -13334,7 +13362,7 @@
       <Placemark>
         <name>The Butchart Gardens</name>
         <description>Extensive and luxurious privately owned (but open) gardens.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -123.4706261,48.5635765,0
@@ -13343,7 +13371,7 @@
       </Placemark>
       <Placemark>
         <name>Skagway Museum</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -135.3116533,59.4557147,0
@@ -13352,7 +13380,7 @@
       </Placemark>
       <Placemark>
         <name>Vista House</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.2443611,45.5395694,0
@@ -13361,7 +13389,7 @@
       </Placemark>
       <Placemark>
         <name>Oregon Coast Aquarium</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -124.0472528,44.6176528,0
@@ -13370,7 +13398,7 @@
       </Placemark>
       <Placemark>
         <name>Rosie the Riveter National Historical Park</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.3572222,37.9097083,0
@@ -13379,7 +13407,7 @@
       </Placemark>
       <Placemark>
         <name>The Art Institute of Chicago</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -87.6237133,41.8795845,0
@@ -13388,7 +13416,7 @@
       </Placemark>
       <Placemark>
         <name>Pumpkin Park</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -112.4704779,54.1130809,0
@@ -13397,7 +13425,7 @@
       </Placemark>
       <Placemark>
         <name>Peace Arch</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.756484,49.0020808,0
@@ -13407,7 +13435,7 @@
       <Placemark>
         <name>Nez Perce National Historical Park Visitor Center</name>
         <description>When I visited, there was a masterfully understated display explaining what a binding treaty is.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -116.8227368,46.4475305,0
@@ -13416,7 +13444,7 @@
       </Placemark>
       <Placemark>
         <name>Bodleian Library</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -1.254042,51.754073,0
@@ -13425,7 +13453,7 @@
       </Placemark>
       <Placemark>
         <name>Radcliffe Camera</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -1.2540476,51.7534307,0
@@ -13435,7 +13463,7 @@
       <Placemark>
         <name><![CDATA[Blackwell's Bookshop]]></name>
         <description>Famous bookshop in Oxford with a MASSIVE underground non-fiction section underneath the quad of one of the local colleges. Also the print/art branch opposite and the music shop next door.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -1.2555315,51.7546524,0
@@ -13444,7 +13472,7 @@
       </Placemark>
       <Placemark>
         <name>Seattle Pinball Museum</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.3247852,47.598065,0
@@ -13453,7 +13481,7 @@
       </Placemark>
       <Placemark>
         <name>Museum of Pop Culture</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.3481245,47.6214824,0
@@ -13462,7 +13490,7 @@
       </Placemark>
       <Placemark>
         <name>The Minack Theatre</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -5.6510503,50.0408464,0
@@ -13472,7 +13500,7 @@
       <Placemark>
         <name>Mill Ends Park</name>
         <description>World’s smallest standalone public park that is actually signed and maintained as such (contested).</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.6732327,45.5161983,0
@@ -13482,7 +13510,7 @@
       <Placemark>
         <name><![CDATA[Powell's City of Books]]></name>
         <description>Extremely large and wonderful independent bookstore.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.6812478,45.5230928,0
@@ -13492,7 +13520,7 @@
       <Placemark>
         <name>Grand Lake Theatre</name>
         <description>A notably well-preserved example of a “movie palace” – a type of ornate cinema that was mostly wiped out by the end of the studio system after WWII. An organist plays before some showings.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.2477279,37.8115054,0
@@ -13502,7 +13530,7 @@
       <Placemark>
         <name>Cypress Freeway Memorial Park</name>
         <description><![CDATA[The Loma Prieta earthquake (1989) partially collapsed a two-level expressway that ran here. The local community, mostly impoverished Black people whose neighborhood the freeway had split, acted heroically, improvising ladders and other tools, pulling trapped drivers out of the wreckage, and administering first aid while EMTs were overloaded. This is one of very few memorials to peacetime community heroism in the world.<br><br>The route of the expressway is now Mandela Parkway, a more modest street with a long linear park in the median.]]></description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.2921431,37.8104377,0
@@ -13511,7 +13539,7 @@
       </Placemark>
       <Placemark>
         <name>Dylan Thomas Writing Shed</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -4.4571313,51.7718388,0
@@ -13520,7 +13548,7 @@
       </Placemark>
       <Placemark>
         <name>Granville Island Public Market</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -123.1351387,49.2726609,0
@@ -13530,7 +13558,7 @@
       <Placemark>
         <name>Wooden Boat Chandlery</name>
         <description>Home of the Wooden Boat Festival</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.7517944,48.1160577,0
@@ -13540,7 +13568,7 @@
       <Placemark>
         <name>Fort Ross</name>
         <description>Remnant of tsarist Russia’s halfhearted colonization of the West Coast. (Sitka, Alaska, is the other site most closely associated with this legacy.)</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -123.2435574,38.5142596,0
@@ -13549,7 +13577,7 @@
       </Placemark>
       <Placemark>
         <name>UTA Flight 772 Memorial</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             11.9538938,16.8654069,0
@@ -13559,7 +13587,7 @@
       <Placemark>
         <name>Hearst Castle Visitor Center</name>
         <description>Newspaper tycoon buys up European art and antiquities and puts them in a castle on a beautiful stretch of coast. Gets made fun of by Orson Welles. Absurd folly but neat to visit.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -121.1863362,35.6505171,0
@@ -13570,7 +13598,7 @@
         <name>Sculpture of Green Fluorescent Protein
 </name>
         <description>See https://engr.udel.edu/news/2016/02/green-fluorescent-protein-illuminating-molecular-level-processes/</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -123.014055,48.5453802,0
@@ -13579,7 +13607,7 @@
       </Placemark>
       <Placemark>
         <name><![CDATA[Makah Cultural & Research Center Museum]]></name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -124.59885,48.3683417,0
@@ -13588,7 +13616,7 @@
       </Placemark>
       <Placemark>
         <name>Haida Heritage Centre</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -131.9974507,53.2482957,0
@@ -13597,7 +13625,7 @@
       </Placemark>
       <Placemark>
         <name>Saxman Tribal House</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -131.5957387,55.3199893,0
@@ -13606,7 +13634,7 @@
       </Placemark>
       <Placemark>
         <name>The Center for Wooden Boats</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.3364817,47.6262814,0
@@ -13615,7 +13643,7 @@
       </Placemark>
       <Placemark>
         <name>The John and Mable Ringling Museum of Art</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -82.5594402,27.3831341,0
@@ -13624,7 +13652,7 @@
       </Placemark>
       <Placemark>
         <name>Norton Museum of Art</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -80.053595,26.7006257,0
@@ -13633,7 +13661,7 @@
       </Placemark>
       <Placemark>
         <name>Skagit Valley Tulip Festival</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.3381135,48.4176221,0
@@ -13643,7 +13671,7 @@
       <Placemark>
         <name>Musée Mécanique</name>
         <description>Collection of automata in a large arcade., worth an hour poking around at the machines despite being in a very touristy area.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.4159684,37.8093037,0
@@ -13653,7 +13681,7 @@
       <Placemark>
         <name><![CDATA[Vollis Simpson Whirligig Park Museum & Gift Shop]]></name>
         <description>Local folk art, worth a visit if in the area</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -77.9134353,35.7236953,0
@@ -13664,7 +13692,7 @@
         <name>Red Rock Island
 </name>
         <description>Technically part of three counties and two cities. Privately owned. https://en.wikipedia.org/wiki/Red_Rock_Island</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.4309761,37.9292124,0
@@ -13673,7 +13701,7 @@
       </Placemark>
       <Placemark>
         <name>El Muro en la Playa, Tijuana</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -117.1238816,32.534258,0
@@ -13682,7 +13710,7 @@
       </Placemark>
       <Placemark>
         <name>Madagascar Photography Museum</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             47.533787,-18.9180931,0
@@ -13693,7 +13721,7 @@
         <name>Sinking of the “Valencia”
 </name>
         <description>The region’s most deadly shipwreck, in 1906: https://en.wikipedia.org/wiki/SS_Valencia#Final_voyage</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -125.005833,48.705556,0
@@ -13704,7 +13732,7 @@
         <name>Strait of Juan de Fuca boundary dispute
 </name>
         <description>Despite warm relations, the US and Canada manage to dispute areas at both ends of both their borders. (See https://en.wikipedia.org/wiki/List_of_areas_disputed_by_Canada_and_the_United_States.) This is the smallest and probably least important: the countries disagree on how to draw the median line in two areas of the Exclusive Economic Zones outside the mouth of the Strait. In short, Canada includes its inland waters as contributing to the median line, while the US uses the low tide line. (See https://www.durham.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/boundary-amp-security-bulletins/bsb5-3_gray.pdf for a little more detail.) The total area in dispute is slightly over 50 km² and (so far as I know) has never led to any actual incidents.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -124.8544008,48.4966318,0
@@ -13715,7 +13743,7 @@
         <name>“Kapitan Man” laser incident
 </name>
         <description>Pin location not exact. https://en.wikipedia.org/wiki/Strait_of_Juan_de_Fuca_laser_incident</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -123.4543437,48.2249596,0
@@ -13724,7 +13752,7 @@
       </Placemark>
       <Placemark>
         <name>Beneath the Streets</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.3340931,47.6028497,0
@@ -13733,7 +13761,7 @@
       </Placemark>
       <Placemark>
         <name>Fremont Troll</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.3474987,47.6510628,0
@@ -13743,7 +13771,7 @@
       <Placemark>
         <name>Wahpepah’s Kitchen</name>
         <description>One of very few restaurants in the US to serve Native American food. (Almost all restaurants de facto serve some Native American food just because so much food is Native American, and many interpretive centers and historical sites serve samples; what makes this unusual is that it’s a “normal” restaurant whose cuisine is Native American.)</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.2246518,37.775483,0
@@ -13752,7 +13780,7 @@
       </Placemark>
       <Placemark>
         <name>Pittock Mansion</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.7162689,45.5252061,0
@@ -13762,7 +13790,7 @@
       <Placemark>
         <name>Alameda Beach</name>
         <description>Good though distant views of ships across the bay, the SF skyline, planes taking off from OAK, etc. Bring binoculars.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.2505241,37.7542503,0
@@ -13772,7 +13800,7 @@
       <Placemark>
         <name>Tacoma Dome</name>
         <description>One of the largest wooden domes in the world, easily visible from the interstate</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.4268089,47.2365504,0
@@ -13781,7 +13809,7 @@
       </Placemark>
       <Placemark>
         <name>Watts Towers Arts Center</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -118.2419485,33.9388608,0
@@ -13791,7 +13819,7 @@
       <Placemark>
         <name>The Getty</name>
         <description>Art museum with beautiful grounds, interesting architcture and a fabulous view of the city.  </description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -118.4740954,34.0780358,0
@@ -13801,7 +13829,7 @@
       <Placemark>
         <name>Walt Disney Concert Hall</name>
         <description>Unique architecture by Frank Gehry</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -118.249845,34.0553454,0
@@ -13811,7 +13839,7 @@
       <Placemark>
         <name>Ljubljana Castle Funicular</name>
         <description>Ed: Funicular to the Castle. Better to get a ticket by way of the tourist pass than paying directly.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             14.5096732,46.050075,0
@@ -13821,7 +13849,7 @@
       <Placemark>
         <name>Star Wars: Mos Espa</name>
         <description><![CDATA[You will never find a more wretch hive of touts and degraded Hollywood sets.<br><br>Look, I get it, you're in Tunisia, and you want to see Star Wars stuff. If you're in Touzeur, it's pretty easy to visit this spot, and hopefully it will get it out of your system.<br><br>Absolutely filled with touts offering camel tours and 4-wheeler excursions across the dunes, plus a smattering of shops with the same stuff you can find anywhere else.<br><br>You can walk around in the ruins of the Berber village and see some of the set additions made for Star Wars. These were clearly just barely good enough to work for a set, and are starting to get somewhat decrepit.<br><br>The drive out there is across the desert on a road that must be regularly 'plowed' to remove blowing sand. You will spend more time getting there than you do visiting, so enjoy this part!<br><br>Added by grajohnt]]></description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             7.8428328,33.9941716,0
@@ -13831,7 +13859,7 @@
       <Placemark>
         <name>KTH R1</name>
         <description><![CDATA[KTH Reactor Hall<br>The research reactor R1 is an experimental stage today, a creative venue for meetings between different disciplines.<br><br>The Reactor Hall originally housed Sweden’s first nuclear reactor, research reactor R1. It was operational between 1954 and 1970, and even though the reactor itself has long since been removed, the Reactor Hall still has an aura of research and experimentation.<br><br>Today, KTH uses the Reactor Hall as a combination of museum, culture centre, seminar room, studio, lab and more. Not least for activities with artistic university colleges in Stockholm. https://www.kth.se/en/thetale/standard-avdelning/kth-reaktorhallen-1.1135540]]></description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             18.0681202,59.3501645,0
@@ -13841,7 +13869,7 @@
       <Placemark>
         <name>Boros Foundation</name>
         <description>Art musem in an old bunker</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             13.3841109,52.5235298,0
@@ -13851,7 +13879,7 @@
       <Placemark>
         <name>BUCHSTABENMUSEUM</name>
         <description>Features old signs with unique typography</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             13.3447599,52.519921,0
@@ -13860,7 +13888,7 @@
       </Placemark>
       <Placemark>
         <name>Ningxia Night Market</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.5153568,25.0562572,0
@@ -13870,7 +13898,7 @@
       <Placemark>
         <name>Datong District</name>
         <description>for old shopping and market streets</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             121.5113064,25.0627243,0
@@ -13879,7 +13907,7 @@
       </Placemark>
       <Placemark>
         <name>Songshan Cultural and Creative Park</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.5606383,25.0438366,0
@@ -13889,7 +13917,7 @@
       <Placemark>
         <name>Din Tai Fung Xinyi Branch</name>
         <description>original branch of dumpling chaing</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             121.530118,25.0335035,0
@@ -13899,7 +13927,7 @@
       <Placemark>
         <name>Ju Ming Museum</name>
         <description>Museum dedicated to he famous sculptor </description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             121.6111702,25.2464241,0
@@ -13908,7 +13936,7 @@
       </Placemark>
       <Placemark>
         <name>Museum of Neon Art</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -118.254718,34.1437207,0
@@ -13917,7 +13945,7 @@
       </Placemark>
       <Placemark>
         <name>Valley Relics Museum</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -118.4999574,34.2138769,0
@@ -13927,7 +13955,7 @@
       <Placemark>
         <name><![CDATA[Tiger & Turtle]]></name>
         <description><![CDATA[Art on top of an old spoil tip, a somewhat-walkable roller coaster track. Alas, you can't walk the loop.]]></description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             6.7379532,51.3756461,0
@@ -13937,7 +13965,7 @@
       <Placemark>
         <name>Tetraeder</name>
         <description>Giant, climbable tetrahedron art on top of a spoil tip.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             6.9598255,51.5273941,0
@@ -13947,7 +13975,7 @@
       <Placemark>
         <name>Ještěd Tower</name>
         <description>Incredible half-antenna, half-hotel from the 1960s.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             14.9846361,50.7326631,0
@@ -13956,7 +13984,7 @@
       </Placemark>
       <Placemark>
         <name>Cape Flattery Observation Deck</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -124.7266347,48.385908,0
@@ -13965,7 +13993,7 @@
       </Placemark>
       <Placemark>
         <name>Bixby Bridge Vista Point</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -121.9024653,36.3725786,0
@@ -13975,7 +14003,7 @@
       <Placemark>
         <name>Alameda Point Antiques Faire</name>
         <description>Better known as the Alameda Flea. A vast open-air market on the even vaster disused runway of a former naval airbase, with views across to the Port of Oakland. Held the first Sunday of each month, with occasional changes to avoid major holidays or for weather. There is an entry fee. Serious shoppers are wise to arrive early, but it’s an amusing stroll at any time of day.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.3027315,37.7899798,0
@@ -13985,7 +14013,7 @@
       <Placemark>
         <name>Timberline Lodge</name>
         <description>The best place to see Mt Hood without climbing it.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -121.7110064,45.3311281,0
@@ -13995,7 +14023,7 @@
       <Placemark>
         <name>Santiago Peak</name>
         <description>Based on one GIS analysis, this is the point in the US from which you can see the largest amount of urbanized land.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -117.5342131,33.7102973,0
@@ -14004,7 +14032,7 @@
       </Placemark>
       <Placemark>
         <name>Sutro Baths</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -122.51365,37.7804444,0
@@ -14013,7 +14041,7 @@
       </Placemark>
       <Placemark>
         <name>Museum of Qvevri and Qvevri Wine</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             45.5033867,42.039464,0
@@ -14022,7 +14050,7 @@
       </Placemark>
       <Placemark>
         <name>Fabrica la Aurora</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -100.7403281,20.9233049,0
@@ -14032,7 +14060,7 @@
       <Placemark>
         <name>The Grotto</name>
         <description>Touching and kitschy by turns.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.5735354,45.5532151,0
@@ -14041,7 +14069,7 @@
       </Placemark>
       <Placemark>
         <name>Kurt Cobain Under the Bridge Memorial</name>
-        <styleUrl>#icon-1608-006064-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             -123.8057111,46.9841799,0
@@ -14052,7 +14080,7 @@
         <name>“The Lookout”
 </name>
         <description>A stretch of road with good parking, clear views to the north and east, and relatively little light pollution for its accessibility. During naked-eye astronomical events (comets, eclipses, meteor showers), locals come here after dark to watch together.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -121.6850723,37.6047501,0
@@ -14062,7 +14090,7 @@
       <Placemark>
         <name>King Street Station</name>
         <description>Train station with a rich history and interesting architecture.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -122.3299086,47.5983889,0
@@ -14072,7 +14100,7 @@
       <Placemark>
         <name><![CDATA[Mustafa's Gemüse Kebap]]></name>
         <description>Some people say this is the best Kebap place in Berlin, usually a queue.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             13.388024,52.4939874,0
@@ -14083,7 +14111,7 @@
         <name>Meridian Hill Park (Malcolm X Park)
 </name>
         <description>Where Jefferson tried to establish the origin of longitudes in the US.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             -77.0358109,38.9210639,0
@@ -14093,7 +14121,7 @@
       <Placemark>
         <name>STRAUSS WORKWEARSTORE Oberhausen</name>
         <description>Amazing cargo trousers</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             6.8853908,51.48874,0
@@ -14103,7 +14131,7 @@
       <Placemark>
         <name>Kanda Myoujin Shrine</name>
         <description>The only shrine (I know of) that has lucky amulets (omamori) dedicated to computer IT luck.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             139.7678943,35.7020186,0
@@ -14113,10 +14141,19 @@
       <Placemark>
         <name>Wasserspiele im Bergpark Wilhelmshöhe, Kassel</name>
         <description>Giant manmade water cascade and artificial waterfalls. Runs on Wednesdays, Sundays and holidays.</description>
-        <styleUrl>#icon-1608-006064-labelson</styleUrl>
+        <styleUrl>#icon-1636-006064-labelson</styleUrl>
         <Point>
           <coordinates>
             9.3963109,51.3159281,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pooseum</name>
+        <styleUrl>#icon-1636-006064-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            147.434134,-42.7373522,0
           </coordinates>
         </Point>
       </Placemark>

@@ -9,7 +9,7 @@
       "name": "Industry"
     },
     "interesting-things": {
-      "count": 370,
+      "count": 371,
       "name": "Interesting Things"
     },
     "museums-attractions": {
@@ -25,11 +25,11 @@
       "name": "Not open to public but visible"
     },
     "para-infrastructural-cultural": {
-      "count": 95,
+      "count": 96,
       "name": "Para-infrastructural / cultural"
     },
     "science": {
-      "count": 24,
+      "count": 26,
       "name": "Science"
     },
     "stays": {
@@ -4627,6 +4627,17 @@
       "id": "goonhilly-earth-station",
       "name": "Goonhilly Earth Station"
     },
+    "gordon-dam": {
+      "category": "science",
+      "coordinates": [
+        145.9764038,
+        -42.7302418
+      ],
+      "created": "2026-12-12T05:32:27.430090",
+      "googlePlaceId": "ChIJYYu4x0IKb6oR7nvALFnQ2qs",
+      "id": "gordon-dam",
+      "name": "Gordon Dam"
+    },
     "graba-screw-factory": {
       "category": "museums-attractions",
       "coordinates": [
@@ -4933,6 +4944,17 @@
       "googlePlaceId": "ChIJywjU6WG_woAR3NrWwrEH_3M",
       "id": "griffith-observatory",
       "name": "Griffith Observatory"
+    },
+    "grote-reber-museum": {
+      "category": "science",
+      "coordinates": [
+        147.4409276,
+        -42.8038809
+      ],
+      "created": "2026-12-12T05:32:27.430107",
+      "googlePlaceId": "ChIJxbFGGwALbqoRRZaMD4P6HH4",
+      "id": "grote-reber-museum",
+      "name": "Grote Reber Museum"
     },
     "grotta-gigante": {
       "category": "nature",
@@ -6449,6 +6471,18 @@
       "googlePlaceId": "ChIJ28JoFAAlv0cR3f-uYNySzEM",
       "id": "kronleuchtersaal",
       "name": "Kronleuchtersaal"
+    },
+    "kruunuvuorensilta": {
+      "category": "interesting-things",
+      "coordinates": [
+        25.0022433,
+        60.174257
+      ],
+      "created": "2026-12-12T05:32:27.417086",
+      "description": "Longest bridge, only for pedestrians, bikes and trams.",
+      "googlePlaceId": "ChIJLewYTAAJkkYR3nt78ZJDF44",
+      "id": "kruunuvuorensilta",
+      "name": "Kruunuvuorensilta"
     },
     "kth-r1": {
       "category": "para-infrastructural-cultural",
@@ -10545,6 +10579,17 @@
         "./data/images/7678404a0d80f5d8f71d055a7e3d0ce377c07b6956b4c9bf536e6d403f9704cc.png"
       ],
       "name": "Ponte da Arrábida"
+    },
+    "pooseum": {
+      "category": "para-infrastructural-cultural",
+      "coordinates": [
+        147.434134,
+        -42.7373522
+      ],
+      "created": "2026-12-12T05:32:27.431443",
+      "googlePlaceId": "ChIJfwC2yNIJbqoRAosg4O5uwjY",
+      "id": "pooseum",
+      "name": "Pooseum"
     },
     "port-museum-of-dunkirk": {
       "category": "museums-attractions",

@@ -7586,6 +7586,24 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
+                    25.0022433,
+                    60.174257,
+                    0
+                ]
+            },
+            "properties": {
+                "name": "Kruunuvuorensilta",
+                "styleUrl": "#icon-1636-A52714-labelson",
+                "styleHash": "-397cadf3",
+                "icon": "images/icon-1.png",
+                "description": "Longest bridge, only for pedestrians, bikes and trams."
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
                     23.6515881,
                     37.9537668,
                     0
@@ -23888,6 +23906,40 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
+                    145.9764038,
+                    -42.7302418,
+                    0
+                ]
+            },
+            "properties": {
+                "name": "Gordon Dam",
+                "styleUrl": "#icon-1856-0F9D58-labelson-nodesc",
+                "styleHash": "339c8022",
+                "icon": "images/icon-7.png"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    147.4409276,
+                    -42.8038809,
+                    0
+                ]
+            },
+            "properties": {
+                "name": "Grote Reber Museum",
+                "styleUrl": "#icon-1856-0F9D58-labelson-nodesc",
+                "styleHash": "339c8022",
+                "icon": "images/icon-7.png"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
                     -122.8475158,
                     38.4040912,
                     0
@@ -23895,8 +23947,8 @@
             },
             "properties": {
                 "name": "Gravenstein Apple Fair",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "They like apples."
             }
@@ -23913,8 +23965,8 @@
             },
             "properties": {
                 "name": "National Lentil Festial\n",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "http://www.lentilfest.com/"
             }
@@ -23931,8 +23983,8 @@
             },
             "properties": {
                 "name": "Burke Museum of Natural History and Culture",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -23948,8 +24000,8 @@
             },
             "properties": {
                 "name": "Museum of Anthropology at UBC",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -23965,8 +24017,8 @@
             },
             "properties": {
                 "name": "Pacific Science Center",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -23982,8 +24034,8 @@
             },
             "properties": {
                 "name": "Science World",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -23999,8 +24051,8 @@
             },
             "properties": {
                 "name": "OMSI",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24016,8 +24068,8 @@
             },
             "properties": {
                 "name": "California Academy of Sciences",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24033,8 +24085,8 @@
             },
             "properties": {
                 "name": "Prelinger Library",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Highly influential library and film archive."
             }
@@ -24051,8 +24103,8 @@
             },
             "properties": {
                 "name": "Oakland Museum of California",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Broad in scope, from local nature to contemporary arts. Every time I take someone here we leave wishing we had more time."
             }
@@ -24069,8 +24121,8 @@
             },
             "properties": {
                 "name": "University of California Botanical Garden",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "A relatively small institution, but dense with interesting plants."
             }
@@ -24087,8 +24139,8 @@
             },
             "properties": {
                 "name": "Locke Chinese School Museum",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "This preserved village documents the lives of Chinese immigrants who helped create a lot of early California’s settler infrastructure. Very interesting and very “weird” in the sense that if you didn’t already know about it, you’d never guess it from anything else you saw in the area. Not the most sophisticated of museums, yet highly recommended if you’re passing by."
             }
@@ -24105,8 +24157,8 @@
             },
             "properties": {
                 "name": "Oregon Shakespeare Festival",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "A somewhat quixotic Shakespeare festival in a middle-of-nowhere town that slowly became one of the world’s largest."
             }
@@ -24123,8 +24175,8 @@
             },
             "properties": {
                 "name": "The Butchart Gardens",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Extensive and luxurious privately owned (but open) gardens."
             }
@@ -24141,8 +24193,8 @@
             },
             "properties": {
                 "name": "Skagway Museum",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24158,8 +24210,8 @@
             },
             "properties": {
                 "name": "Vista House",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24175,8 +24227,8 @@
             },
             "properties": {
                 "name": "Oregon Coast Aquarium",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24192,8 +24244,8 @@
             },
             "properties": {
                 "name": "Rosie the Riveter National Historical Park",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24209,8 +24261,8 @@
             },
             "properties": {
                 "name": "The Art Institute of Chicago",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24226,8 +24278,8 @@
             },
             "properties": {
                 "name": "Pumpkin Park",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24243,8 +24295,8 @@
             },
             "properties": {
                 "name": "Peace Arch",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24260,8 +24312,8 @@
             },
             "properties": {
                 "name": "Nez Perce National Historical Park Visitor Center",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "When I visited, there was a masterfully understated display explaining what a binding treaty is."
             }
@@ -24278,8 +24330,8 @@
             },
             "properties": {
                 "name": "Bodleian Library",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24295,8 +24347,8 @@
             },
             "properties": {
                 "name": "Radcliffe Camera",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24312,8 +24364,8 @@
             },
             "properties": {
                 "name": "Blackwell's Bookshop",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Famous bookshop in Oxford with a MASSIVE underground non-fiction section underneath the quad of one of the local colleges. Also the print/art branch opposite and the music shop next door."
             }
@@ -24330,8 +24382,8 @@
             },
             "properties": {
                 "name": "Seattle Pinball Museum",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24347,8 +24399,8 @@
             },
             "properties": {
                 "name": "Museum of Pop Culture",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24364,8 +24416,8 @@
             },
             "properties": {
                 "name": "The Minack Theatre",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24381,8 +24433,8 @@
             },
             "properties": {
                 "name": "Mill Ends Park",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "World’s smallest standalone public park that is actually signed and maintained as such (contested)."
             }
@@ -24399,8 +24451,8 @@
             },
             "properties": {
                 "name": "Powell's City of Books",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Extremely large and wonderful independent bookstore."
             }
@@ -24417,8 +24469,8 @@
             },
             "properties": {
                 "name": "Grand Lake Theatre",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "A notably well-preserved example of a “movie palace” – a type of ornate cinema that was mostly wiped out by the end of the studio system after WWII. An organist plays before some showings."
             }
@@ -24435,8 +24487,8 @@
             },
             "properties": {
                 "name": "Cypress Freeway Memorial Park",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "The Loma Prieta earthquake (1989) partially collapsed a two-level expressway that ran here. The local community, mostly impoverished Black people whose neighborhood the freeway had split, acted heroically, improvising ladders and other tools, pulling trapped drivers out of the wreckage, and administering first aid while EMTs were overloaded. This is one of very few memorials to peacetime community heroism in the world.<br><br>The route of the expressway is now Mandela Parkway, a more modest street with a long linear park in the median."
             }
@@ -24453,8 +24505,8 @@
             },
             "properties": {
                 "name": "Dylan Thomas Writing Shed",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24470,8 +24522,8 @@
             },
             "properties": {
                 "name": "Granville Island Public Market",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24487,8 +24539,8 @@
             },
             "properties": {
                 "name": "Wooden Boat Chandlery",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Home of the Wooden Boat Festival"
             }
@@ -24505,8 +24557,8 @@
             },
             "properties": {
                 "name": "Fort Ross",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Remnant of tsarist Russia’s halfhearted colonization of the West Coast. (Sitka, Alaska, is the other site most closely associated with this legacy.)"
             }
@@ -24523,8 +24575,8 @@
             },
             "properties": {
                 "name": "UTA Flight 772 Memorial",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24540,8 +24592,8 @@
             },
             "properties": {
                 "name": "Hearst Castle Visitor Center",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Newspaper tycoon buys up European art and antiquities and puts them in a castle on a beautiful stretch of coast. Gets made fun of by Orson Welles. Absurd folly but neat to visit."
             }
@@ -24558,8 +24610,8 @@
             },
             "properties": {
                 "name": "Sculpture of Green Fluorescent Protein\n",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "See https://engr.udel.edu/news/2016/02/green-fluorescent-protein-illuminating-molecular-level-processes/"
             }
@@ -24576,8 +24628,8 @@
             },
             "properties": {
                 "name": "Makah Cultural & Research Center Museum",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24593,8 +24645,8 @@
             },
             "properties": {
                 "name": "Haida Heritage Centre",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24610,8 +24662,8 @@
             },
             "properties": {
                 "name": "Saxman Tribal House",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24627,8 +24679,8 @@
             },
             "properties": {
                 "name": "The Center for Wooden Boats",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24644,8 +24696,8 @@
             },
             "properties": {
                 "name": "The John and Mable Ringling Museum of Art",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24661,8 +24713,8 @@
             },
             "properties": {
                 "name": "Norton Museum of Art",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24678,8 +24730,8 @@
             },
             "properties": {
                 "name": "Skagit Valley Tulip Festival",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24695,8 +24747,8 @@
             },
             "properties": {
                 "name": "Musée Mécanique",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Collection of automata in a large arcade., worth an hour poking around at the machines despite being in a very touristy area."
             }
@@ -24713,8 +24765,8 @@
             },
             "properties": {
                 "name": "Vollis Simpson Whirligig Park Museum & Gift Shop",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Local folk art, worth a visit if in the area"
             }
@@ -24731,8 +24783,8 @@
             },
             "properties": {
                 "name": "Red Rock Island\n",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Technically part of three counties and two cities. Privately owned. https://en.wikipedia.org/wiki/Red_Rock_Island"
             }
@@ -24749,8 +24801,8 @@
             },
             "properties": {
                 "name": "El Muro en la Playa, Tijuana",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24766,8 +24818,8 @@
             },
             "properties": {
                 "name": "Madagascar Photography Museum",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24783,8 +24835,8 @@
             },
             "properties": {
                 "name": "Sinking of the “Valencia”\n",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "The region’s most deadly shipwreck, in 1906: https://en.wikipedia.org/wiki/SS_Valencia#Final_voyage"
             }
@@ -24801,8 +24853,8 @@
             },
             "properties": {
                 "name": "Strait of Juan de Fuca boundary dispute\n",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Despite warm relations, the US and Canada manage to dispute areas at both ends of both their borders. (See https://en.wikipedia.org/wiki/List_of_areas_disputed_by_Canada_and_the_United_States.) This is the smallest and probably least important: the countries disagree on how to draw the median line in two areas of the Exclusive Economic Zones outside the mouth of the Strait. In short, Canada includes its inland waters as contributing to the median line, while the US uses the low tide line. (See https://www.durham.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/boundary-amp-security-bulletins/bsb5-3_gray.pdf for a little more detail.) The total area in dispute is slightly over 50 km² and (so far as I know) has never led to any actual incidents."
             }
@@ -24819,8 +24871,8 @@
             },
             "properties": {
                 "name": "“Kapitan Man” laser incident\n",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Pin location not exact. https://en.wikipedia.org/wiki/Strait_of_Juan_de_Fuca_laser_incident"
             }
@@ -24837,8 +24889,8 @@
             },
             "properties": {
                 "name": "Beneath the Streets",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24854,8 +24906,8 @@
             },
             "properties": {
                 "name": "Fremont Troll",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24871,8 +24923,8 @@
             },
             "properties": {
                 "name": "Wahpepah’s Kitchen",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "One of very few restaurants in the US to serve Native American food. (Almost all restaurants de facto serve some Native American food just because so much food is Native American, and many interpretive centers and historical sites serve samples; what makes this unusual is that it’s a “normal” restaurant whose cuisine is Native American.)"
             }
@@ -24889,8 +24941,8 @@
             },
             "properties": {
                 "name": "Pittock Mansion",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24906,8 +24958,8 @@
             },
             "properties": {
                 "name": "Alameda Beach",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Good though distant views of ships across the bay, the SF skyline, planes taking off from OAK, etc. Bring binoculars."
             }
@@ -24924,8 +24976,8 @@
             },
             "properties": {
                 "name": "Tacoma Dome",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "One of the largest wooden domes in the world, easily visible from the interstate"
             }
@@ -24942,8 +24994,8 @@
             },
             "properties": {
                 "name": "Watts Towers Arts Center",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -24959,8 +25011,8 @@
             },
             "properties": {
                 "name": "The Getty",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Art museum with beautiful grounds, interesting architcture and a fabulous view of the city.  "
             }
@@ -24977,8 +25029,8 @@
             },
             "properties": {
                 "name": "Walt Disney Concert Hall",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Unique architecture by Frank Gehry"
             }
@@ -24995,8 +25047,8 @@
             },
             "properties": {
                 "name": "Ljubljana Castle Funicular",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Ed: Funicular to the Castle. Better to get a ticket by way of the tourist pass than paying directly."
             }
@@ -25013,8 +25065,8 @@
             },
             "properties": {
                 "name": "Star Wars: Mos Espa",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "You will never find a more wretch hive of touts and degraded Hollywood sets.<br><br>Look, I get it, you're in Tunisia, and you want to see Star Wars stuff. If you're in Touzeur, it's pretty easy to visit this spot, and hopefully it will get it out of your system.<br><br>Absolutely filled with touts offering camel tours and 4-wheeler excursions across the dunes, plus a smattering of shops with the same stuff you can find anywhere else.<br><br>You can walk around in the ruins of the Berber village and see some of the set additions made for Star Wars. These were clearly just barely good enough to work for a set, and are starting to get somewhat decrepit.<br><br>The drive out there is across the desert on a road that must be regularly 'plowed' to remove blowing sand. You will spend more time getting there than you do visiting, so enjoy this part!<br><br>Added by grajohnt"
             }
@@ -25031,8 +25083,8 @@
             },
             "properties": {
                 "name": "KTH R1",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "KTH Reactor Hall<br>The research reactor R1 is an experimental stage today, a creative venue for meetings between different disciplines.<br><br>The Reactor Hall originally housed Sweden’s first nuclear reactor, research reactor R1. It was operational between 1954 and 1970, and even though the reactor itself has long since been removed, the Reactor Hall still has an aura of research and experimentation.<br><br>Today, KTH uses the Reactor Hall as a combination of museum, culture centre, seminar room, studio, lab and more. Not least for activities with artistic university colleges in Stockholm. https://www.kth.se/en/thetale/standard-avdelning/kth-reaktorhallen-1.1135540"
             }
@@ -25049,8 +25101,8 @@
             },
             "properties": {
                 "name": "Boros Foundation",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Art musem in an old bunker"
             }
@@ -25067,8 +25119,8 @@
             },
             "properties": {
                 "name": "BUCHSTABENMUSEUM",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Features old signs with unique typography"
             }
@@ -25085,8 +25137,8 @@
             },
             "properties": {
                 "name": "Ningxia Night Market",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -25102,8 +25154,8 @@
             },
             "properties": {
                 "name": "Datong District",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "for old shopping and market streets"
             }
@@ -25120,8 +25172,8 @@
             },
             "properties": {
                 "name": "Songshan Cultural and Creative Park",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -25137,8 +25189,8 @@
             },
             "properties": {
                 "name": "Din Tai Fung Xinyi Branch",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "original branch of dumpling chaing"
             }
@@ -25155,8 +25207,8 @@
             },
             "properties": {
                 "name": "Ju Ming Museum",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Museum dedicated to he famous sculptor "
             }
@@ -25173,8 +25225,8 @@
             },
             "properties": {
                 "name": "Museum of Neon Art",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -25190,8 +25242,8 @@
             },
             "properties": {
                 "name": "Valley Relics Museum",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -25207,8 +25259,8 @@
             },
             "properties": {
                 "name": "Tiger & Turtle",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Art on top of an old spoil tip, a somewhat-walkable roller coaster track. Alas, you can't walk the loop."
             }
@@ -25225,8 +25277,8 @@
             },
             "properties": {
                 "name": "Tetraeder",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Giant, climbable tetrahedron art on top of a spoil tip."
             }
@@ -25243,8 +25295,8 @@
             },
             "properties": {
                 "name": "Ještěd Tower",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Incredible half-antenna, half-hotel from the 1960s."
             }
@@ -25261,8 +25313,8 @@
             },
             "properties": {
                 "name": "Cape Flattery Observation Deck",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -25278,8 +25330,8 @@
             },
             "properties": {
                 "name": "Bixby Bridge Vista Point",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -25295,8 +25347,8 @@
             },
             "properties": {
                 "name": "Alameda Point Antiques Faire",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Better known as the Alameda Flea. A vast open-air market on the even vaster disused runway of a former naval airbase, with views across to the Port of Oakland. Held the first Sunday of each month, with occasional changes to avoid major holidays or for weather. There is an entry fee. Serious shoppers are wise to arrive early, but it’s an amusing stroll at any time of day."
             }
@@ -25313,8 +25365,8 @@
             },
             "properties": {
                 "name": "Timberline Lodge",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "The best place to see Mt Hood without climbing it."
             }
@@ -25331,8 +25383,8 @@
             },
             "properties": {
                 "name": "Santiago Peak",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Based on one GIS analysis, this is the point in the US from which you can see the largest amount of urbanized land."
             }
@@ -25349,8 +25401,8 @@
             },
             "properties": {
                 "name": "Sutro Baths",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -25366,8 +25418,8 @@
             },
             "properties": {
                 "name": "Museum of Qvevri and Qvevri Wine",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -25383,8 +25435,8 @@
             },
             "properties": {
                 "name": "Fabrica la Aurora",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -25400,8 +25452,8 @@
             },
             "properties": {
                 "name": "The Grotto",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Touching and kitschy by turns."
             }
@@ -25418,8 +25470,8 @@
             },
             "properties": {
                 "name": "Kurt Cobain Under the Bridge Memorial",
-                "styleUrl": "#icon-1608-006064-labelson-nodesc",
-                "styleHash": "672042b4",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
                 "icon": "images/icon-8.png"
             }
         },
@@ -25435,8 +25487,8 @@
             },
             "properties": {
                 "name": "“The Lookout”\n",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "A stretch of road with good parking, clear views to the north and east, and relatively little light pollution for its accessibility. During naked-eye astronomical events (comets, eclipses, meteor showers), locals come here after dark to watch together."
             }
@@ -25453,8 +25505,8 @@
             },
             "properties": {
                 "name": "King Street Station",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Train station with a rich history and interesting architecture."
             }
@@ -25471,8 +25523,8 @@
             },
             "properties": {
                 "name": "Mustafa's Gemüse Kebap",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Some people say this is the best Kebap place in Berlin, usually a queue."
             }
@@ -25489,8 +25541,8 @@
             },
             "properties": {
                 "name": "Meridian Hill Park (Malcolm X Park)\n",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Where Jefferson tried to establish the origin of longitudes in the US."
             }
@@ -25507,8 +25559,8 @@
             },
             "properties": {
                 "name": "STRAUSS WORKWEARSTORE Oberhausen",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Amazing cargo trousers"
             }
@@ -25525,8 +25577,8 @@
             },
             "properties": {
                 "name": "Kanda Myoujin Shrine",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "The only shrine (I know of) that has lucky amulets (omamori) dedicated to computer IT luck."
             }
@@ -25543,10 +25595,27 @@
             },
             "properties": {
                 "name": "Wasserspiele im Bergpark Wilhelmshöhe, Kassel",
-                "styleUrl": "#icon-1608-006064-labelson",
-                "styleHash": "1468cf8f",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
                 "icon": "images/icon-8.png",
                 "description": "Giant manmade water cascade and artificial waterfalls. Runs on Wednesdays, Sundays and holidays."
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    147.434134,
+                    -42.7373522,
+                    0
+                ]
+            },
+            "properties": {
+                "name": "Pooseum",
+                "styleUrl": "#icon-1636-006064-labelson-nodesc",
+                "styleHash": "2e08a10f",
+                "icon": "images/icon-8.png"
             }
         },
         {

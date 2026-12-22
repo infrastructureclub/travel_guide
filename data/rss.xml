@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:51:57 +0000</lastBuildDate>
-    <item>
-      <title>“Stourbridge Junction - Unique train shuttle to Stourbridge Town” added in Stourbridge, United Kingdom</title>
-      <link>https://infrastructureclub.org/travel_guide/#stourbridge-junction-unique-train-shuttle-to-stourbridge-town</link>
-      <description>Class 139 - it's like a minibus on wheels and flywheel powered! Fun 3 min trip. Plus you might catch George the station cat while you're there.</description>
-      <guid isPermaLink="false">stourbridge-junction-unique-train-shuttle-to-stourbridge-town</guid>
-      <pubDate>Mon, 04 May 2026 19:47:36 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 00:14:57 +0000</lastBuildDate>
     <item>
       <title>“Diglis Fish Pass” added in Worcester, United Kingdom</title>
       <link>https://infrastructureclub.org/travel_guide/#diglis-fish-pass</link>
@@ -360,6 +353,13 @@ Has adjacent pseudo transporter bridge / hand-cranked cable car.</description>
       <link>https://infrastructureclub.org/travel_guide/#tgvzu-technikgeschichtlicher-verein-zrcher-unterland</link>
       <guid isPermaLink="false">tgvzu-technikgeschichtlicher-verein-zrcher-unterland</guid>
       <pubDate>Sat, 12 Dec 2026 21:51:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>“Times Square (Sound Installation)” added in Times Square, United States</title>
+      <link>https://infrastructureclub.org/travel_guide/#times-square-sound-installation</link>
+      <description>In the ~triangular subway grate in the triangular block between 7th Ave, Broadway, 45th St and 46th street, there is a sound art installation - a resonant humming that is said to be similar to bells after they have been rung. If you know what it sounds like, you can hear it in busy times, but better to go when it's a bit quieter (good luck with that in Times Sq.)</description>
+      <guid isPermaLink="false">times-square-sound-installation</guid>
+      <pubDate>Tue, 22 Dec 2026 00:14:57 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -25,7 +25,7 @@
       "name": "Not open to public but visible"
     },
     "para-infrastructural-cultural": {
-      "count": 96,
+      "count": 97,
       "name": "Para-infrastructural / cultural"
     },
     "science": {
@@ -14592,6 +14592,18 @@
       "googlePlaceId": "ChIJqVV-i6oBBDQRGlHI1xA5W6M",
       "id": "times-square",
       "name": "Times Square"
+    },
+    "times-square-sound-installation": {
+      "category": "para-infrastructural-cultural",
+      "coordinates": [
+        -73.9852465,
+        40.7585178
+      ],
+      "created": "2026-12-22T00:14:57.177950",
+      "description": "In the ~triangular subway grate in the triangular block between 7th Ave, Broadway, 45th St and 46th street, there is a sound art installation - a resonant humming that is said to be similar to bells after they have been rung. If you know what it sounds like, you can hear it in busy times, but better to go when it's a bit quieter (good luck with that in Times Sq.)",
+      "googlePlaceId": "ChIJa8bGuVVYwokRrZ46Yd0tJAE",
+      "id": "times-square-sound-installation",
+      "name": "Times Square (Sound Installation)"
     },
     "tingly-bridge": {
       "category": "interesting-things",

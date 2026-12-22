@@ -25640,6 +25640,24 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
+                    -73.9852465,
+                    40.7585178,
+                    0
+                ]
+            },
+            "properties": {
+                "name": "Times Square (Sound Installation)",
+                "styleUrl": "#icon-1636-006064-labelson",
+                "styleHash": "bb7176a",
+                "icon": "images/icon-8.png",
+                "description": "In the ~triangular subway grate in the triangular block between 7th Ave, Broadway, 45th St and 46th street, there is a sound art installation - a resonant humming that is said to be similar to bells after they have been rung. If you know what it sounds like, you can hear it in busy times, but better to go when it's a bit quieter (good luck with that in Times Sq.)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
                     17.4042636,
                     49.5971845,
                     0
